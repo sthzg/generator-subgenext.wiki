@@ -7,9 +7,9 @@ Make sure you have Node>=6 and the latest Yeoman Cli installed.
 Checkout the `proof-of-concept` branch into a directory of your choice and `npm link` it so that the generator is globally available.
 
 ```sh
-git clone git@github.com:sthzg/generator-subgenext.git
-cd generator-subgenext
-npm link
+▶ git clone git@github.com:sthzg/generator-subgenext.git
+▶ cd generator-subgenext
+▶ npm link
 ```
 
 Running `$ yo` should list `Subgenext` in the list of available generators now.
@@ -20,16 +20,16 @@ Let's start by installing a dummy generator and a dummy sub generator
 
 ```sh
 # create a directory and cd into it
-cd my-playground && cd $_
+▶ cd my-playground && cd $_
 
 # install our dummy host generator (normally this would be your angular. react, electron, whatever gen)
-npm i generator-yoburger
+▶ npm i generator-yoburger
 
 # run locally installed generator to create some files
-yo ./node_modules/generator-yoburger
+▶ yo ./node_modules/generator-yoburger
 
 # next we install an external subgen for the yoburger generator
-npm i -D contrib-subgen-yoburger-bbq
+▶ npm i -D contrib-subgen-yoburger-bbq
 ```
 
 Due to the way the early prototype resolves installed packages, we need to add the host generator as a dependency into `package.json`. Open an editor of your choice and add it to your `devDependencies`:
@@ -45,7 +45,7 @@ Due to the way the early prototype resolves installed packages, we need to add t
 
 ```sh
 # change back into the directory you've created above
-cd my-playground
+▶ cd my-playground
 
 # list installed external subgens
 ▶ yo subgenext
