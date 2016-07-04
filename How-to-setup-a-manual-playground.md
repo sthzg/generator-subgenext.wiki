@@ -57,7 +57,7 @@ Found 1 sub generator
    create node_modules/generator-yoburger/extgens/bbq/index.js
 
 # check that this actually runs
-▶ yo ./node_modules/generator-yoburger/extgens/bbq
+▶ yo yoburger:bbq
 Let's BBQ
 
 # that's too much fun, deactivate it
