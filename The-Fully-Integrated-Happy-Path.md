@@ -30,11 +30,13 @@ host_name:foobar
 host_name:hameggs
 ```
 
-Arguably it may make sense to give developers an option to include the last token (`addons`) as an intermediary namespace separator, leading to `host_name:addons:foobar`, etc.
+• Arguably it may make sense to give developers an option to include the last token (`addons`) as an intermediary namespace separator, leading to `host_name:addons:foobar`, etc.
 
-Checking for compatibility should be possible by declaring the hostgen as a peer dep in the subgen and using semver to resolve compatibility between the versions (allowing for user friendly log messages if (or once) an update breaks compatibility).
+• Checking for compatibility should be possible by declaring the hostgen as a peer dep in the subgen and using semver to resolve compatibility between the versions (allowing for user friendly log messages if (or once) an update breaks compatibility).
 
-External subgen packages should be resolvable the same way as `generator-` packages, i.e. being allowed anywhere inside `env.findGeneratorsIn()`.
+• External subgen packages should be resolvable the same way as `generator-` packages, i.e. being allowed anywhere inside `env.findGeneratorsIn()`.
+
+• A strategy/hierarchy for handling namespace collisions would be necessary, probably allowing users to configure their preferred subgen in case of collisions (e.g. prompted on the UI and stored in a config file).
 
 **Research**  
 One thing I'd like to research is whether it is possible by simply using the `env` api (and thus not even having to touch Yo's internals, e.g. by extending `yeoman-generator`'s base class)  
