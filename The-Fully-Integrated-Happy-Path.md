@@ -37,4 +37,5 @@ Checking for compatibility should be possible by declaring the hostgen as a peer
 External subgen packages should be resolvable the same way as `generator-` packages, i.e. being allowed anywhere inside `env.findGeneratorsIn()`.
 
 **Research**  
-One thing I'd like to research is whether it is possible by simply using the `env` api (and thus not even having to touch Yo's internals, e.g. by extending `yeoman-generator`'s base class) => would happen on the hostgen-side.
+One thing I'd like to research is whether it is possible by simply using the `env` api (and thus not even having to touch Yo's internals, e.g. by extending `yeoman-generator`'s base class) 
+=> would happen on the hostgen-side, but there would have to be a way to catch the "You don't seem to have a generator with the name hostgen:subgen installed" error as an entry point to scan the env for qualifying external subgens.
