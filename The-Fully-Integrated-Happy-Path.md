@@ -1,4 +1,4 @@
-This is a outline of how the proposed modularity would work if it were fully integrated into Yeoman.
+This is an outline of how the proposed modularity would work if it were fully integrated into Yeoman's infrastructure.
 
 - install a generator of your choice (like always, further referred to as the hostgen)
 - install external subgens, either core-dev-maintained or contributed (different prefixes)
