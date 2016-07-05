@@ -23,7 +23,7 @@ Let's start by installing a dummy generator and a dummy sub generator
 ▶ cd my-playground && cd $_
 
 # install our dummy host generator (normally this would be your angular. react, electron, whatever gen)
-▶ npm i generator-yoburger
+▶ npm i generator-yoburger --save-dev
 
 # run locally installed generator to create some files
 ▶ yo ./node_modules/generator-yoburger
@@ -32,7 +32,7 @@ Let's start by installing a dummy generator and a dummy sub generator
 ▶ npm i -D contrib-subgen-yoburger-bbq
 ```
 
-Due to the way the early prototype resolves installed packages, we need to add the host generator as a dependency into `package.json`. Open an editor of your choice and add it to your `devDependencies`:
+Due to the way the early prototype resolves installed packages, we need to add the host generator as a dependency into `package.json`. This is accomplished by the *--save-dev* flag. Your `devDependencies` section in *package.json* should look like so:
 
 ```
 "devDependencies": {
