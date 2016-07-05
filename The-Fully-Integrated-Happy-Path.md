@@ -6,7 +6,7 @@ This is an outline of how the proposed modularity would work if it were fully in
 
 If it's tackled from the Yeoman side, the environment would have to be updated to include logic on the proposed subgen-prefixes `contrib-subgen-<hostgen_name>-foobar` and `subgen-<hostgen_name>-foobar`. 
 
-In it's env-lookup and registration stage, it would register packages that follow these naming conventions under the host generator's namespace. Let's work with an example package:
+In it's env-lookup and registration stage, it would register packages that follow these naming conventions under the host generator's namespace `??? env.register('subgen-<hostgen>-foobar', 'hostgen:subgenname') ???`. Let's work with an example package:
 
 ```
 contrib-subgen-<host_name>-addons
