@@ -4,7 +4,7 @@ This is an outline of how the proposed modularity would work if it were fully in
 - install external subgens, either core-dev-maintained or contributed (different prefixes)
 - the external subgens are now available on the hostgen's namespace
 
-If it's tackled from the Yeoman side, the environment would have to be updated to include logic on the proposed subgen-prefixes `contrib-subgen-<hostgen_name>-foobar` and `subgen-<hostgen_name>-foobar`. 
+If it's tackled from the [yo-cli](https://github.com/yeoman/yo) side, creating the environment would have to be updated to include logic on the proposed subgen-prefixes `contrib-subgen-<hostgen_name>-foobar` and `subgen-<hostgen_name>-foobar`. 
 
 In it's env-lookup and registration stage, it would register packages that follow these naming conventions under the host generator's namespace `??? env.register('subgen-<hostgen>-foobar', 'hostgen:subgenname') ???`. Let's work with an example package:
 
