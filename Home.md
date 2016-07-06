@@ -17,7 +17,7 @@ Dependencies: requires Yo's maintainers to approve of the idea and merge changes
 
 ***
 
-### Write your generator as a custom adapter on `yeoman-env`
+### 2) Write your generator as a custom adapter on `yeoman-env`
 
 `yeoman-yo` is nothing other than a tool that implements an adapter for `yeoman-env`, which in turn does most of Yeoman's infrastructure-related tasks. If we wanted to write an umbrella generator with custom lookup-patterns, we might opt to implement this adapter on our own, gaining maximum flexibility but presumably losing much of the niceties baked into the yo cli already.
 
