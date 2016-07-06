@@ -11,7 +11,7 @@ Thinking about implementations lead us to three approaches:
 
 ### 1) Bake functionality into Yeoman's cli client
 
-Find more information about `(1)` in [The Fully Integrated Happy Path](https://github.com/sthzg/generator-subgenext/wiki/The-Fully-Integrated-Happy-Path).
+Find more information in [The Fully Integrated Happy Path](https://github.com/sthzg/generator-subgenext/wiki/The-Fully-Integrated-Happy-Path).
 
 Dependencies: requires Yo's maintainers to approve of the idea and merge changes into their packages (or implement them on their own)
 
