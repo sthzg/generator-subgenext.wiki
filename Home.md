@@ -1,6 +1,6 @@
 This package is more about an idea than an implementation. For its motivation take a look at the [README](https://github.com/sthzg/generator-subgenext). If the goals appeal to you, read on.
 
-Thinking about possible implementations lead us (currently) to three possible approaches.
+Thinking about implementations lead us to three approaches:
 
 1. Bake functionality into Yeoman's cli client (`yeoman-yo`), 
 2. Write your generator as a custom adapter on `yeoman-env`
