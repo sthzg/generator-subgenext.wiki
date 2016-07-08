@@ -1,4 +1,4 @@
-This page shows how to setup a playground for working with `generator-subgenext`. Please keep in mind, that this is only a POC branch and things are rough around the edges (e.g. working with locally installed packages only at the moment).
+This page shows how to setup a playground for working with `generator-subgenext`. Please keep in mind, that this is only a POC branch and things may be rough around the edges.
 
 Make sure you have Node>=6 and the latest Yeoman Cli installed. 
 
@@ -29,10 +29,10 @@ Let's start by installing a dummy generator and a dummy sub generator
 ▶ yo ./node_modules/generator-yoburger
 
 # next we install an external subgen for the yoburger generator
-▶ npm i -D contrib-subgen-yoburger-bbq
+▶ npm i contrib-subgen-yoburger-bbq
 ```
 
-Due to the way the early prototype resolves installed packages, we need to add the host generator as a dependency into `package.json`. This is accomplished by the *--save-dev* flag. Your `devDependencies` section in *package.json* should look like so:
+Due to the way the early prototype resolves installed packages, we need to add the host generator as a dependency into `package.json`. Your `devDependencies` section in *package.json* should look like:
 
 ```
 "devDependencies": {
