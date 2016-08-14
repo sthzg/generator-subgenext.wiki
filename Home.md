@@ -27,4 +27,4 @@ Dependencies: requires a generator's author to implement their generator differe
 
 ### 3) Provide a CLI tool that handles activating and deactivating external subgens
 
-Neither requires any changes in yeoman's core nor existing generators and thus is the actionable start of writing a proof-of-concept for this idea. It is what's available in mainline (currently the `proof-of-concept` branch) and described in the [README](https://github.com/sthzg/generator-subgenext) as well as in [How to Setup a Manual Playground](https://github.com/sthzg/generator-subgenext/wiki/How-to-setup-a-manual-playground).
+Neither requires any changes in Yeoman's core nor existing generators and thus is the actionable start of writing a proof-of-concept for this idea. It is what's available in `master` and described in the [README](https://github.com/sthzg/generator-subgenext).
